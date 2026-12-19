@@ -1,0 +1,6 @@
+{
+  "name": "Pulidos Maravilla — La Safor",
+  "description": "Sitio web comercial de Pulidos Maravilla en Carrer de la Condesa de Pardo Bazán, 1 (Rafelcofer, La Safor): pulido, diamantado y vitrificado de mármol, terrazo y suelo hidráulico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
